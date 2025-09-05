@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.832);
+    h1{
+        font-size: 22px;
+        color: white;
+        margin-left: 40px;
+        margin-top: ;
+    }
+    
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 150px;
+    padding-right: 150px;
+   background-color: rgba(9, 3, 55, 0.529);
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    h1{
+        font-size: 25px;
+    }
+}
+.group-link{
+    display: flex;
+    gap: 20px;
+    a{
+        font-size: 20px;
+        text-decoration: none;
+        color: white;
+    }
+}
+.content{
+    width: 100%;
+    height: 100vh;
+    
+    display: flex;
+}
+
+
+.left{
+    width: 70%;
+    height: 100vh;
+    
+    
+}
+
+.top{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding-bottom: 10px;
+}
+
+.btn{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    
+    padding-bottom: 10px;
+}
+.card-topup{
+    width: 180px;
+    height: 50px;
+    background-color: rgba(128, 128, 128, 0.603);
+    display: flex;
+    justify-content: space-between;
+    align-items: cneter;
+    margin-left: 50px;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    color: white;
+    p>b{
+        color: orange;
+    }
+
+    img{
+        width: 50px;
+        height: 50px;
+    }
+}
+.card-topup:hover{
+    background-color: rgb(128, 128, 128);
+}
+.card-topup>img:hover{
+    transform: scale(1.15);
+    transition: 0.5s ease;
+}
+.right{
+    width: 30%;
+    height: 65vh;
+    margin-top: 10px;
+    margin-right: 70px;
+    margin-left: 15px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.19);
+    line-height: 30px;
+    padding-top: 5px;
+    padding-bottom: 8px;
+    border-radius: 10px;
+}
+.banner>img{
+    width: 100%;
+    height: 20vh;
+}
+.form>input{
+    width: 95%;
+    margin: 3px;
+    padding: 7px;
+    border: 1px solid grey;
+    border-radius: 7px;
+    background-color: transparent;
+    
+}
+.item-card>button{
+    width: 100%;
+    padding: 10px 0px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(128, 128, 128, 0.853);
+    color: white;
+    
+}
+.item-card{
+    p{
+        font-size: 12px;
+        margin-left: 15px;
+    }
+    h1{
+        font-size: 20px;
+        margin-left: 0px;
+    }
+    h3{
+        font-size: 12px;
+    }
+    h2{
+        font-size: 20px;
+    }
+    
+    
+}
